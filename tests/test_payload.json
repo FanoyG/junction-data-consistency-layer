@@ -1,0 +1,18 @@
+{
+  "event_type": "daily.data.sleep.created",
+  "team_id": "8b1e2f3a-1234-4567-8901-abcdef123456",
+  "user_id": "1449752e-0d8a-40e0-9206-91ab099b2537",
+  "client_user_id": "test_user_1",
+  "data": {
+    "id": "e2e0eb04-6641-4858-9de5-649efb41b346",
+    "user_id": "1449752e-0d8a-40e0-9206-91ab099b2537",
+    "calendar_date": "2026-08-19",
+    "source": {"provider": "oura", "type": "ring"},
+    "state": "confirmed",
+    "duration": 28800,
+    "total": 25000,
+    "efficiency": 0.9,
+    "score": 82,
+    "created_at": "2026-08-19T06:30:00Z"
+  }
+}
